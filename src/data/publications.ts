@@ -16,7 +16,7 @@ export const publications: Publication[] = [
     title:
       "Q-MMR: Off-Policy Evaluation via Recursive Reweighting and Moment Matching",
     authors: "Xiang Li, Nan Jiang",
-    venue: "arXiv preprint arXiv:2605.06474",
+    venue: "NeurIPS'2026",
     year: "2026",
     highlight:
       "A new off-policy evaluation algorithm based on weight learning, with guarantees under general function approximation that require only function realizability.",
