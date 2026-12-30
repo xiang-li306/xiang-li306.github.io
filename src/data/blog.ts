@@ -1,4 +1,4 @@
-import worriesOnAi from "../content/notes/worries-on-ai.md?raw";
+// import worriesOnAi from "../content/notes/worries-on-ai.md?raw";
 import contextualMultinomialBandits from "../content/notes/contextual-multinomial-bandits.md?raw";
 import roleOfRlInLlmReasoning from "../content/notes/role-of-rl-in-llm-reasoning.md?raw";
 import concentrationInequalityCheatsheet from "../content/notes/concentration-inequality-cheatsheet.md?raw";
@@ -15,16 +15,16 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
-  {
-    title: "Worries on AI",
-    date: "2026-05",
-    summary:
-      "A personal reflection on language models, scaling, reasoning, self-evolution, and the gap between carbon-based and silicon-based intelligence.",
-    slug: "worries-on-ai",
-    type: "markdown",
-    content: worriesOnAi,
-    tags: ["AI", "LLM", "philosophy"],
-  },
+  // {
+  //   title: "Worries on AI",
+  //   date: "2026-05",
+  //   summary:
+  //     "A personal reflection on language models, scaling, reasoning, self-evolution, and the gap between carbon-based and silicon-based intelligence.",
+  //   slug: "worries-on-ai",
+  //   type: "markdown",
+  //   content: worriesOnAi,
+  //   tags: ["AI", "LLM", "philosophy"],
+  // },
   {
     title: "Concentration Inequality Cheatsheet",
     date: "2026-02",
